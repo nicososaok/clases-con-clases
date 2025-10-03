@@ -68,6 +68,6 @@ function testClaseEdificio() {
 
 function main() {
   testClaseEdificio();
-  console.log("otro cambio");
+  console.log("Vino otra persona y modificó está línea de código");
 }
 main();
